@@ -1,0 +1,5 @@
+node_modules/
+.next/
+videos/
+*.mp4
+*.webm
