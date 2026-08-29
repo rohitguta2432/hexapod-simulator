@@ -30,3 +30,11 @@ stance width) while it walks. Drag to orbit, scroll to zoom.
 
 UI/concept inspired by [Dilum Sanjaya](https://github.com/DilumSanjaya)'s
 hexapod simulator — the IK, gait math, and this implementation are my own.
+
+---
+
+### 🤝 Work with me
+
+I'm an **AI Consultant · Forward Deployed Engineer** — I embed with teams and ship AI to production: agents, MCP integrations, and LLM features, with evals proving they work.
+
+**→ [rohitraj.tech/en/hire](https://rohitraj.tech/en/hire)**
